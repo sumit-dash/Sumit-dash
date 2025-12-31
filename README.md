@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm [Your Name]
+# 👋 Hi, I'm Sumit
 
 ### Full-Stack Developer | Fintech Enthusiast | Problem Solver
 
