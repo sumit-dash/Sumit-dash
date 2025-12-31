@@ -4,10 +4,9 @@
 
 ### Full-Stack Developer | Fintech Enthusiast | Problem Solver
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourprofile)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://yourportfolio.com)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yourusername)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sumitdash)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sumiit.dash@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sumit-dash)
 
 </div>
 
@@ -17,8 +16,8 @@
 
 ```typescript
 const developer = {
-    name: "Your Name",
-    location: "Ghaziabad, India",
+    name: "Sumit Kumar Dash",
+    location: "Odisha, India",
     role: "Full-Stack Developer",
     
     code: ["Java", "TypeScript", "JavaScript", "Python"],
@@ -194,18 +193,18 @@ I'm always open to interesting conversations and collaboration opportunities!
 - 💼 **Looking for:** Full-Stack Developer roles, Fintech projects
 - 🌱 **Open to:** Collaborating on open-source projects
 - 💬 **Ask me about:** Java, Spring Boot, React, Microservices, System Design
-- 📫 **Reach me:** [your.email@example.com](mailto:your.email@example.com)
+- 📫 **Reach me:** [sumiit.dash@gmail.com](mailto:sumiit.dash@gmail.com)
 - ⚡ **Fun fact:** I debug code faster with coffee ☕
 
 <div align="center">
 
 ### 📊 Profile Views
 
-![Visitor Count](https://profile-counter.glitch.me/yourusername/count.svg)
+![Visitor Count](https://profile-counter.glitch.me/sumit-dash/count.svg)
 
 ### ⚡ Activity Graph
 
-[![Your Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=yourusername&theme=tokyo-night&hide_border=true)](https://github.com/yourusername)
+[![Your Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sumit-dash&theme=tokyo-night&hide_border=true)](https://github.com/yourusername)
 
 </div>
 
@@ -228,8 +227,8 @@ I'm always open to interesting conversations and collaboration opportunities!
 
 If you like my projects, consider supporting me:
 
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/yourusername)
-[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-100000?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/yourusername)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/sumit-dash)
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-100000?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/sumit-dash)
 
 ---
 
@@ -248,13 +247,13 @@ If you like my projects, consider supporting me:
 <br>
 
 ### Contribution Graph
-![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=yourusername&custom_title=Contribution%20Graph&theme=react-dark)
+![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=sumit-dash&custom_title=Contribution%20Graph&theme=react-dark)
 
 ### Coding Time (WakaTime)
 <!--START_SECTION:waka-->
 <!--END_SECTION:waka-->
 
 ### Trophy Case
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=yourusername&theme=tokyonight&no-frame=true&margin-w=15)
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=sumit-dash&theme=tokyonight&no-frame=true&margin-w=15)
 
 </details>
