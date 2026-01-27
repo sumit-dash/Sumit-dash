@@ -79,7 +79,7 @@ const developer = {
 
 ## 🌟 Featured Projects
 
-### 🏦 [Enterprise Fintech Platform](https://github.com/yourusername/fintech-platform)
+### 🏦 [Enterprise Fintech Platform](https://github.com/sumit-dash/fintech-platform)
 **A complete banking system with 14 microservices**
 
 - 🔐 JWT authentication & 2FA security
@@ -97,7 +97,7 @@ const developer = {
 
 ---
 
-### 🚀 [Real-Time Chat Application](https://github.com/yourusername/chat-app)
+### 🚀 [Real-Time Chat Application](https://github.com/sumit-dash/chat-app)
 **Scalable messaging platform with WebSocket**
 
 - 💬 Real-time messaging with Socket.io
@@ -110,7 +110,7 @@ const developer = {
 
 ---
 
-### 📦 [E-Commerce Microservices](https://github.com/yourusername/ecommerce-microservices)
+### 📦 [E-Commerce Microservices](https://github.com/sumit-dash/ecommerce-microservices)
 **Cloud-native e-commerce solution**
 
 - 🛒 Product catalog & shopping cart
@@ -123,7 +123,7 @@ const developer = {
 
 ---
 
-### 🤖 [AI-Powered Task Manager](https://github.com/yourusername/ai-task-manager)
+### 🤖 [AI-Powered Task Manager](https://github.com/sumit-dash/ai-task-manager)
 **Smart productivity tool with AI suggestions**
 
 - ✅ Task prioritization with ML
@@ -140,11 +140,11 @@ const developer = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=sumit-dash&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sumit-dash&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumit-dash&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 </div>
 
